@@ -1,0 +1,11 @@
+{
+  "URL_PNG1": "https://yourdomain.com/assets/banner1.png",
+  "URL_PNG2": "https://yourdomain.com/assets/banner2.png",
+  "URL_CLIENT": "https://yourdomain.com/download/client.apk",
+  "URL_GAME_FILES": "https://yourdomain.com/download/game.zip",
+  "URL_GAME_FILES_UPD": "https://yourdomain.com/download/files_upd.zip",
+  "URL_BG_IMAGE": "https://yourdomain.com/assets/bg.jpg",
+  "URL_BG_VIDEO": "https://yourdomain.com/assets/bg_video.mp4",
+  "clientVersionCode": 1,
+  "gameFilesVersionCode": 1
+}
